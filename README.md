@@ -1,4 +1,10 @@
+[![Fjell Lib · Rust. Operations for your data model.](https://raw.githubusercontent.com/fjellgrunn/.github/852d51c72c2be6148576036a765d66b113c54f45/art/rust-lib.jpg)](https://getfjell.com/lib.html?language=rust)
+
+[Field guide](https://getfjell.com/lib.html?language=rust) · [Diagram](https://getfjell.com/diagrams.html?language=rust#flow-lib) · [Connections](https://getfjell.com/architecture.html?language=rust#part-lib) · [Playbook](https://github.com/fjellgrunn/rust-lib/blob/a312afbd9ae31ae1521e5e6417519af0c1c408ea/docs/playbooks.md) · [For agents](https://getfjell.com/agents.html)
+
 # Fjell lib for Rust
+
+> Define the operations an application actually needs. Treat a duplicate create, a missing update and a retry as separate cases.
 
 **Source preview · Rust 1.89+ · Apache-2.0**
 
